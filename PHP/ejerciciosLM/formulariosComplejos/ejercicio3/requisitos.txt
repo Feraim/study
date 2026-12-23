@@ -1,0 +1,15 @@
+3. Gestor de Archivos Seguro y Autenticado (Nivel: Pro)
+El reto: Crear una zona "privada" donde se puedan subir y gestionar documentos.
+Seguridad: Un formulario de login que verifique contra una "constante" o variable de sesión 
+(cap. 7, 49). Si el login es exitoso, crea una cookie de "sesión activa" que dure 10 minutos 
+(cap. 48, 50).
+Gestión de Archivos:
+Un formulario para subir archivos mediante AJAX (Fetch API) para que la página no se recargue 
+(cap. 47).
+Antes de guardar el archivo, renómbralo usando la fecha y hora actual para evitar duplicados 
+(cap. 40).
+Muestra una lista de los archivos subidos (puedes guardarlos en una carpeta y leerlos con un 
+ciclo, o guardar los nombres en un arreglo de sesión).
+Cada archivo debe tener un botón de "Eliminar" que envíe el nombre por un formulario oculto.
+Validación: Usa isset() y empty() en cada paso para evitar errores de variables no definidas 
+si alguien intenta acceder directamente a los archivos de procesamiento (cap. 45).

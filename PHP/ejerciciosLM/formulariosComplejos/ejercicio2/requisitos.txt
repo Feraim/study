@@ -1,0 +1,15 @@
+2. Sistema de "Carrito de Compras" basado en Sesiones (Nivel: Experto)
+El reto: Simular un sistema de ventas donde el "almacén" es un arreglo multidimensional 
+definido en un archivo externo.
+Interfaz: Un formulario que muestre productos. Al hacer clic en "Añadir", se debe 
+enviar por POST el ID del producto (cap. 43).
+Lógica de Negocio:
+Crea una función propia que busque el producto en tu arreglo (cap. 33).
+Almacena los productos seleccionados en una variable de sesión. Si el usuario 
+añade el mismo producto dos veces, aumenta la cantidad en lugar de duplicar la fila.
+Usa un formulario con un input de tipo número para actualizar las cantidades 
+directamente desde el "carrito".
+Calcula el total, subtotal e IVA usando funciones matemáticas y dale formato 
+de moneda con number_format (cap. 38, 39).
+Implementa un cupón de descuento que se valide mediante una expresión regular 
+(ej: "DESC-10" para 10% de descuento).

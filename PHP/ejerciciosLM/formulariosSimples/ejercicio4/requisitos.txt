@@ -1,0 +1,14 @@
+4. Sistema de Carga de Documentos (Upload de Archivos)
+
+Objetivo: Aprender a enviar y gestionar archivos en el servidor.
+
+Descripción: Implementa un formulario para que un usuario suba su "Currículum" 
+en formato PDF o una foto de perfil.
+
+Lógica:
+    - Configura el formulario con el atributo enctype="multipart/form-data" indispensable 
+    para archivos.
+    - En PHP, valida el tamaño del archivo y su extensión (puedes usar funciones de strings 
+    para verificar que termine en .pdf o .jpg).
+    - Nivel Pro: Intenta realizar el envío del archivo sin recargar la página utilizando AJAX 
+    (Fetch API) como se explica en el capítulo 47.

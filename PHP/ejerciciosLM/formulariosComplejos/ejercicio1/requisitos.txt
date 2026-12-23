@@ -1,0 +1,9 @@
+1. El "Multi-Step Wizard" de Registro con Persistencia (Nivel: Alto)
+El reto: Crear un formulario de registro dividido en 3 pasos (vistas diferentes) que no pierda la información al navegar entre ellos.
+Paso 1: Datos básicos (Usuario, Email, Password). Debes validar el usuario con expresiones regulares (cap. 52) y encriptar la clave con password_hash (cap. 42).
+Paso 2: Perfil (Intereses con checkboxes, país con select). Debes manejar estos datos como arreglos (cap. 8, 44).
+Paso 3: Subida de archivos. El usuario debe subir una foto de perfil y un CV en PDF. Debes validar que el archivo no supere un tamaño específico y que la extensión sea correcta (cap. 46).
+Lógica Compleja:
+Usa sesiones ($_SESSION) para arrastrar los datos de un paso a otro (cap. 49).
+Si un usuario intenta saltar al paso 3 sin haber llenado el paso 1, usa header() para redirigirlo automáticamente (cap. 51).
+Al finalizar, muestra un resumen total extrayendo los datos de la sesión y usando funciones de strings para formatear los nombres (cap. 35, 36).

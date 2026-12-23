@@ -1,0 +1,12 @@
+2. Formulario de Encuesta (Select múltiple y Checkbox)
+
+Objetivo: Gestionar múltiples opciones y arreglos desde un formulario.
+
+Descripción: Diseña una encuesta de "Intereses de Programación".
+
+Lógica:
+    - Usa un SELECT múltiple para elegir lenguajes de programación y varios CHECKBOX para 
+    áreas de interés (Web, Móvil, IA).
+    - Al recibir los datos, procesa las opciones seleccionadas (que llegan como un arreglo) usando 
+    un ciclo foreach para mostrar cada interés en una lista.
+    - Usa la función empty() para mostrar un aviso si el usuario no seleccionó ninguna opción.
